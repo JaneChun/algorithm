@@ -19,4 +19,6 @@ class Solution:
         backtrack([])
 
         return result
+
+# 시간복잡도 : O(N * N!) = N개로 만들 수 있는 순열 개수는 N! * 순열의 길이 N(slice 비용)
         
