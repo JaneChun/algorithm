@@ -7,3 +7,5 @@ class Solution:
         sorted_count = sorted(count.items(), key=lambda x:x[1], reverse=True)
 
         return [x[0] for x in sorted_count[:k]]
+
+# 시간복잡도 counter O(n) + sort O(n log n) = O(n log n)
