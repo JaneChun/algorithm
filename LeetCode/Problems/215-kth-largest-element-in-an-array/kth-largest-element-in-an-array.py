@@ -17,3 +17,7 @@ class Solution:
                 heapq.heappop(heap)
 
         return heap[0]
+
+
+    # 시간복잡도: O(n log k), 공간복잡도: k (힙 길이)
+    # 힙 푸시: log(k) * n번 반복
